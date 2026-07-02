@@ -1,0 +1,9 @@
+{
+  "name": "tg-fx8-npmfixture",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FX-8 npm sandbox lane fixture: debug pins ms transitively (override target).",
+  "dependencies": {
+    "debug": "4.3.1"
+  }
+}
